@@ -1,8 +1,8 @@
 {
-  "version": "0.7.2-beta",
-  "url": "https://github.com/JammesPark/R36S-ROM-STORE-UPDATES/releases/download/store-v0.7.2-beta/R36S_ROM_STORE_0.7.2-beta_OTA.zip",
-  "sha256": "82d483eb94190583125b6ab0ecb6dc227a3df2e00d6da192fc5a85da79cc36e5",
-  "size": 23659544,
+  "version": "0.7.3-beta",
+  "url": "https://github.com/JammesPark/R36S-ROM-STORE-UPDATES/releases/download/store-v0.7.3-beta/R36S_ROM_STORE_0.7.3-beta_OTA.zip",
+  "sha256": "799e41807af03a83af8d0fe38ba16db6c49440eb22b0634d57791dcc21d1be44",
+  "size": 23650108,
   "min_version": "0.7.1-beta",
-  "notes": "Novo grupo oficial do Telegram na tela Sobre: https://t.me/r36sportsromstorebr.\nQR Code do grupo gerado offline pela biblioteca interna, com abertura e ampliação corrigidas.\nTraduções e links da documentação atualizados; LivePix preservado."
+  "notes": "Correção emergencial de downloads de ROMs presos no último percentual: confirmação explícita da saída do downloader, limites de inatividade e de finalização, cancelamento supervisionado e liberação da fila em caso de encerramento anormal. A instalação só prossegue após sucesso do download; os 100% não são simulados.\nCorreção da espera indefinida no download OTA: finalização, limites de espera e verificação de tamanho e SHA-256 de cópia isolada.\nReutilização de pacote completo previamente validado, nova tentativa em falhas transitórias e fases de progresso distintas.\nMenor consumo de memória na verificação quando sha256sum está disponível; diagnóstico em logs/ota_ultimo.log.\nLivePix, Telegram, catálogo, temas e dados do usuário preservados."
 }
