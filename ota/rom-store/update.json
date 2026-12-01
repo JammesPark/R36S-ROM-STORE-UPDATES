@@ -1,8 +1,8 @@
 {
-  "version": "0.7.6-beta",
-  "url": "https://github.com/JammesPark/R36S-ROM-STORE-UPDATES/releases/download/store-v0.7.6-beta/R36S_ROM_STORE_0.7.6-beta_OTA.zip",
-  "sha256": "da09973334fa0aba0a1af18b51decb56ee809caadce521081b1d5242e4580c02",
-  "size": 23669012,
+  "version": "0.7.7-beta",
+  "url": "https://github.com/JammesPark/R36S-ROM-STORE-UPDATES/releases/download/store-v0.7.7-beta/R36S_ROM_STORE_0.7.7-beta_OTA.zip",
+  "sha256": "407460057acf65811a8fe7c1e3d9847d2c55560feabeea491b4c6fddb622fc08",
+  "size": 23670615,
   "min_version": "0.7.1-beta",
-  "notes": "Reconhecimento do modelo do console pelo Device Tree e tentativa de aplicar a resolução correspondente no primeiro acesso, baseado no R36S PORT HUB 0.5.5 de Lag do Lira (GPL-3.0).\nSeleção manual com parâmetros SDL explícitos, verificação das dimensões gráficas efetivas, modo automático e restauração segura após 15 segundos. Preservada a compensação de painéis 720x720 e o layout interno 640x480 dos temas Pulse e Matrix.\nMigração de metadados da 0.7.0-beta: launcher antigo, caminhos de imagens legados, aliases da mesma pasta Ports, campos vazios e entradas duplicadas; preservação das imagens personalizadas e dos demais jogos.\nTestes automatizados de resolução, gamelist, instalação e OTA. Modos físicos dependem do firmware; compatibilidade com todos os consoles e frontends ainda não foi validada fisicamente."
+  "notes": "Recuperação segura de downloads de ROMs travados em 99% (incluindo o cenário relatado no AeUX): após 15 segundos sem confirmação, somente arquivos com tamanho exato informado pelo servidor podem ser recuperados.\nValidação completa de arquivos ZIP, 7z e RAR; ROMs diretas recuperadas exigem SHA-256. Downloads incompletos, corrompidos ou com erro explícito continuam sendo rejeitados.\nProteção dos diretórios de instalação de ROMs e diagnóstico adicional de modelo, placa, firmware, kernel e SDL.\nTestes automatizados do instalador real e da recuperação aprovados na revisão privada; validação física no AeUX e em outros firmwares ainda pendente."
 }
