@@ -1,8 +1,8 @@
 {
-  "version": "0.7.5-beta",
-  "url": "https://github.com/JammesPark/R36S-ROM-STORE-UPDATES/releases/download/store-v0.7.5-beta/R36S_ROM_STORE_0.7.5-beta_OTA.zip",
-  "sha256": "87c593e8b8c302f2985db1be65f97f928f7fef43b75c99b226c9b77b7f0e094a",
-  "size": 23665016,
+  "version": "0.7.6-beta",
+  "url": "https://github.com/JammesPark/R36S-ROM-STORE-UPDATES/releases/download/store-v0.7.6-beta/R36S_ROM_STORE_0.7.6-beta_OTA.zip",
+  "sha256": "da09973334fa0aba0a1af18b51decb56ee809caadce521081b1d5242e4580c02",
+  "size": 23669012,
   "min_version": "0.7.1-beta",
-  "notes": "Lista manual de resoluções comuns e detectadas, mesmo quando o SDL informa apenas o modo atual.\nAcesso à seleção em Aparência e personalização e Informações do console, com rolagem e indicação do modo escolhido.\nProteção de confirmação em 15 segundos e recusa de modos incompatíveis, inclusive retorno silencioso do driver ao modo anterior.\nTestes automatizados aprovados; validação física de cada modo ainda necessária."
+  "notes": "Reconhecimento do modelo do console pelo Device Tree e tentativa de aplicar a resolução correspondente no primeiro acesso, baseado no R36S PORT HUB 0.5.5 de Lag do Lira (GPL-3.0).\nSeleção manual com parâmetros SDL explícitos, verificação das dimensões gráficas efetivas, modo automático e restauração segura após 15 segundos. Preservada a compensação de painéis 720x720 e o layout interno 640x480 dos temas Pulse e Matrix.\nMigração de metadados da 0.7.0-beta: launcher antigo, caminhos de imagens legados, aliases da mesma pasta Ports, campos vazios e entradas duplicadas; preservação das imagens personalizadas e dos demais jogos.\nTestes automatizados de resolução, gamelist, instalação e OTA. Modos físicos dependem do firmware; compatibilidade com todos os consoles e frontends ainda não foi validada fisicamente."
 }
