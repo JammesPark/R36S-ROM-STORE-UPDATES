@@ -1,8 +1,8 @@
 {
-  "version": "0.7.7-beta",
-  "url": "https://github.com/JammesPark/R36S-ROM-STORE-UPDATES/releases/download/store-v0.7.7-beta/R36S_ROM_STORE_0.7.7-beta_OTA.zip",
-  "sha256": "407460057acf65811a8fe7c1e3d9847d2c55560feabeea491b4c6fddb622fc08",
-  "size": 23670615,
+  "version": "0.7.8-beta",
+  "url": "https://github.com/JammesPark/R36S-ROM-STORE-UPDATES/releases/download/store-v0.7.8-beta/R36S_ROM_STORE_0.7.8-beta_OTA.zip",
+  "sha256": "b8f985a0c18e64bfdb9dc23d235ed2cd6b81410be5f3cebb065393b1d69a0cc6",
+  "size": 23673023,
   "min_version": "0.7.1-beta",
-  "notes": "Recuperação segura de downloads de ROMs travados em 99% (incluindo o cenário relatado no AeUX): após 15 segundos sem confirmação, somente arquivos com tamanho exato informado pelo servidor podem ser recuperados.\nValidação completa de arquivos ZIP, 7z e RAR; ROMs diretas recuperadas exigem SHA-256. Downloads incompletos, corrompidos ou com erro explícito continuam sendo rejeitados.\nProteção dos diretórios de instalação de ROMs e diagnóstico adicional de modelo, placa, firmware, kernel e SDL.\nTestes automatizados do instalador real e da recuperação aprovados na revisão privada; validação física no AeUX e em outros firmwares ainda pendente."
+  "notes": "Corrige a proporção e a centralização em painéis rotacionados e reconhece o modelo AISLPC RG52 Mini, preservando telas quadradas e o layout 640x480.\nCorrige mensagens de instalação de ROMs, textos de busca e novidades nos quatro idiomas; remove o atalho duplicado da Temas Store em Aparência.\nAdiciona seleção do mecanismo de download: normal, automático, Aria2 com duas ou quatro conexões quando instalado no sistema, com retorno seguro ao cURL/Wget.\nPreserva a recuperação de downloads e as validações da versão anterior. Testes físicos de resolução e do Aria2 ainda necessários; o executável Aria2 não está incluído."
 }
