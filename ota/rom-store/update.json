@@ -1,8 +1,8 @@
 {
-  "version": "0.7.8-beta",
-  "url": "https://github.com/JammesPark/R36S-ROM-STORE-UPDATES/releases/download/store-v0.7.8-beta/R36S_ROM_STORE_0.7.8-beta_OTA.zip",
-  "sha256": "b8f985a0c18e64bfdb9dc23d235ed2cd6b81410be5f3cebb065393b1d69a0cc6",
-  "size": 23673023,
+  "version": "0.7.9-beta",
+  "url": "https://github.com/JammesPark/R36S-ROM-STORE-UPDATES/releases/download/store-v0.7.9-beta/R36S_ROM_STORE_0.7.9-beta_OTA.zip",
+  "sha256": "cfa2450c07e17dcfb31a60a478fa8c9d12e3a943c00a27e52cd4beb0ad6d3c15",
+  "size": 23791622,
   "min_version": "0.7.1-beta",
-  "notes": "Corrige a proporção e a centralização em painéis rotacionados e reconhece o modelo AISLPC RG52 Mini, preservando telas quadradas e o layout 640x480.\nCorrige mensagens de instalação de ROMs, textos de busca e novidades nos quatro idiomas; remove o atalho duplicado da Temas Store em Aparência.\nAdiciona seleção do mecanismo de download: normal, automático, Aria2 com duas ou quatro conexões quando instalado no sistema, com retorno seguro ao cURL/Wget.\nPreserva a recuperação de downloads e as validações da versão anterior. Testes físicos de resolução e do Aria2 ainda necessários; o executável Aria2 não está incluído."
+  "notes": "Adaptação automática para telas quadradas como R36S Plus 720x720, com melhor aproveitamento dos painéis e preservação de 640x480 e widescreen.\nRecuperação segura do download do pacote BIOS em 100%, com prazo de conclusão, retomada e validação do arquivo compactado e MD5 quando disponível.\nRevisão dos quatro idiomas (português, inglês, espanhol e russo), mensagens dinâmicas e ajustes Pulse/Matrix.\nNovas tentativas de catálogo após falhas transitórias de DNS, proteção do cache de capas em baixa memória e diagnóstico adicional de encerramentos 137.\n320 capturas e regressões automatizadas aprovadas; testes físicos em AeUX e R36S Plus e captura/transmissão no novo layout ainda pendentes."
 }
